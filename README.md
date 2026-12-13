@@ -1,7 +1,7 @@
 <h2 align="center">Hi there, I'm necotan</h2>
 
 <p align="center">
-  IT/CS student building web apps around cars, photography, and everyday tools.
+  CS student building web apps around cars, photography, and everyday tools.
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ## About me
 
-- IT/CS student | TypeScript / Next.js / Supabase
+- CS student | TypeScript / Next.js / Supabase
 - Interested in mobility & automotive, security, infrastructure, frontend/backend, and UI/UX
 
 ## Tech I've touched
