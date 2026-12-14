@@ -22,8 +22,8 @@
 ## Activities
 
 <p align="center">
-  <img alt="GitHub stats" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=necotan&show_icons=true&hide=contribs&line_height=24&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=e6edf3&icon_color=8b949e&ring_color=e6edf3" />
-  <img alt="Top languages" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=necotan&layout=compact&langs_count=6&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=e6edf3" />
+  <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=necotan&show_icons=true&hide=contribs&line_height=24&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=e6edf3&icon_color=8b949e&ring_color=e6edf3" />
+  <img alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=necotan&layout=compact&langs_count=6&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=e6edf3" />
 </p>
 
 <p align="center">
