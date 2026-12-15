@@ -1,7 +1,16 @@
 ## Hi, I'm necotan
 
-CS student building web apps around cars, photography, and everyday tools.
-Blog: [necotan log.](https://necotan-log.com/)
+CS student in Japan, building web apps around cars, photography, and everyday tools.
+Currently working on **milenote**, a car maintenance-cost tracker.
+
+<pre>
+const links = {
+  blog:      "<a href="https://necotan-log.com/">necotan-log.com</a>",
+  instagram: ["<a href="https://www.instagram.com/necotanv2/">@necotanv2</a>", "<a href="https://www.instagram.com/necotan_zn6/">@necotan_zn6</a>"],
+  x:         "<a href="https://x.com/necotanv2">@necotanv2</a>",
+  discord:   "@necotan",
+};
+</pre>
 
 ## About me
 
