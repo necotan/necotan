@@ -33,6 +33,6 @@ const techIveTouched = {
 ## Activities
 
 <p align="center">
-  <img width="52%" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=necotan&show_icons=true&hide=contribs&line_height=24&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=e6edf3&icon_color=8b949e&ring_color=e6edf3" />
-  <img width="46%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=necotan&background=161b22&border=30363d&stroke=30363d&ring=e6edf3&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e" />
+  <img width="49%" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=necotan&show_icons=true&hide=contribs&line_height=24&bg_color=161b22&border_color=30363d&title_color=e6edf3&text_color=e6edf3&icon_color=8b949e&ring_color=e6edf3" />
+  <img width="44%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=necotan&background=161b22&border=30363d&stroke=30363d&ring=e6edf3&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e" />
 </p>
